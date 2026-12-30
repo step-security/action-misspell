@@ -42,7 +42,7 @@ inputs:
     default: 'false'
 runs:
   using: 'docker'
-  image: 'docker://ghcr.io/step-security/action-misspell:v1.31.2@sha256:eae9d6a077ed0dc4da6807046158756720ca2592d19040d744458448adcc8ccb' #v1.32.0
+  image: 'docker://ghcr.io/step-security/action-misspell:v1.31.2@sha256:eae9d6a077ed0dc4da6807046158756720ca2592d19040d744458448adcc8ccb' #v1.31.2
 branding:
   icon: 'edit'
   color: 'gray-dark'

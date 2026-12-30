@@ -1,13 +1,12 @@
-<<<<<<< 102b868b95f28df768443b2b844014d376c05883
-FROM golang:1.27-alpine3.24@sha256:eb61c3873c97416fff0116553fff65d67a3549f72e11d9758849a689cdd8b523
-=======
-FROM debian:bookworm-slim@sha256:8fc23199a66929a35c183c2592c022cd5a99f07fd512fc0e1b9cee4b7329fe2c
->>>>>>> f94abde465858f5d35ee2d4ab55a02a00df1721d
+FROM golang:1.28-alpine3.24@sha256:8a75a689dd0c842764e6df05ff6d8a06fd2c2824f3668352f747bef28e6b39fa
 
 ENV REVIEWDOG_VERSION=v0.21.3 \
     MISSPELL_VERSION=v0.8.0
 
 RUN apk add --no-cache \
+        busybox=1.38.0-r13 \
+        busybox-binsh=1.38.0-r13 \
+        ssl_client=1.38.0-r13 \
         ca-certificates \
         git \
         wget \

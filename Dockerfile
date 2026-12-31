@@ -1,9 +1,12 @@
-FROM golang:1.27-alpine3.24@sha256:eb61c3873c97416fff0116553fff65d67a3549f72e11d9758849a689cdd8b523
+FROM golang:1.28-alpine3.24@sha256:8a75a689dd0c842764e6df05ff6d8a06fd2c2824f3668352f747bef28e6b39fa
 
 ENV REVIEWDOG_VERSION=v0.21.3 \
     MISSPELL_VERSION=v0.8.0
 
 RUN apk add --no-cache \
+        busybox=1.38.0-r13 \
+        busybox-binsh=1.38.0-r13 \
+        ssl_client=1.38.0-r13 \
         ca-certificates \
         git \
         wget \
